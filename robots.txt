@@ -1,0 +1,13 @@
+﻿User-agent: *
+Allow: /
+Disallow: /send-form.php
+Disallow: /config.php
+Disallow: /vendor/
+Disallow: /composer.json
+Disallow: /composer.lock
+Disallow: /backup.zip
+Disallow: /fyrone.zip
+Disallow: /fyrone-deploy.zip
+Disallow: /styles_extracted/
+
+Sitemap: https://fyrone.com/sitemap.xml
