@@ -31,7 +31,7 @@ if (empty($recaptchaResponse)) {
     exit;
 }
 
-$recaptchaSecret = "6LchcFYtAAAAAIORLnoinzttnD2SLQjhKkNed6Vq";
+$recaptchaSecret = defined('RECAPTCHA_SECRET') ? RECAPTCHA_SECRET : '';
 $verifyUrl = "https://www.google.com/recaptcha/api/siteverify";
 $verifyData = http_build_query([
     "secret" => $recaptchaSecret,

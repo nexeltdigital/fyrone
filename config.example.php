@@ -7,3 +7,5 @@ define('SMTP_FROM', 'your-email@example.com');
 define('SMTP_FROM_NAME', 'Fyrone Contact Form');
 define('TO_EMAIL', 'your-email@example.com');
 define('TO_NAME', 'Fyrone Team');
+
+define('RECAPTCHA_SECRET', 'your-recaptcha-secret-key');
